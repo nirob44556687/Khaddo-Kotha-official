@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khaddo Kotha | 100+ Features Bio</title>
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --neon-green: #0be881; /* আপনার পছন্দ করা সবুজ কালার */
+            --glass: rgba(255, 255, 255, 0.05);
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; cursor: none; }
+
+        body {
+            /* প্রিমিয়াম অ্যানিমেটেড মেশ গ্রেডিয়েন্ট ব্যাকগ্রাউন্ড */
+            background: linear-gradient(-45deg, #050505, #150a2e, #0a1a2e, #050505);
+            background-size: 400% 400%;
+            animation: meshBG 12s ease infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: white;
+            overflow: hidden;
+            position: relative;
+        }
+
+        @keyframes meshBG { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+
+        /* ৫২টি আনলিমিটেড কালার চেঞ্জিং মরিচ বাত্তি */
+        .light {
+            position: absolute;
+            width: 8px; height: 8px;
+            border-radius: 50%;
+            filter: blur(2px);
+            z-index: -1;
+            animation: rainbowFlicker 3s infinite linear, moveLight 10s infinite alternate;
+        }
+
+        @keyframes rainbowFlicker {
+            0% { background: #ff0000; box-shadow: 0 0 15px #ff0000; }
+            25% { background: #00ff00; box-shadow: 0 0 15px #00ff00; }
+            50% { background: #0000ff; box-shadow: 0 0 15px #0000ff; }
+            75% { background: #ffff00; box-shadow: 0 0 15px #ffff00; }
+            100% { background: #ff00ff; box-shadow: 0 0 15px #ff00ff; }
+        }
+
+        /* মাউস ট্রেইল */
+        .cursor-dot {
+            width: 12px; height: 12px;
+            background: white;
+            border-radius: 50%;
+            position: fixed;
+            pointer-events: none;
+            z-index: 1000;
+            box-shadow: 0 0 20px white;
+            transition: transform 0.1s ease-out;
+        }
+
+        /* মেইন কার্ড */
+        .master-card {
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--border);
+            padding: 50px 30px;
+            border-radius: 50px;
+            text-align: center;
+            width: 95%;
+            max-width: 420px;
+            box-shadow: 0 50px 100px rgba(0,0,0,1);
+            transform-style: preserve-3d;
+            z-index: 10;
+        }
+
+        /* লোগো ও নিওন গ্রিন রিং (আপনার দেওয়া ছবি অনুযায়ী) */
+        .profile-ring {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 30px;
+        }
+
+        .profile-ring::after {
+            content: "";
+            position: absolute;
+            top: -15px; left: -15px; right: -15px; bottom: -15px;
+            border-radius: 50%;
+            border: 4px solid var(--neon-green);
+            /* সবুজ ধোঁয়ার মতো গ্লো ইফেক্ট */
+            box-shadow: 0 0 30px var(--neon-green), inset 0 0 30px var(--neon-green);
+            animation: smokeGlow 2s infinite alternate;
+        }
+
+        @keyframes smokeGlow {
+            0% { opacity: 0.6; transform: scale(0.95) rotate(0deg); box-shadow: 0 0 20px var(--neon-green); }
+            100% { opacity: 1; transform: scale(1.05) rotate(5deg); box-shadow: 0 0 50px var(--neon-green), 0 0 80px rgba(11, 232, 129, 0.4); }
+        }
+
+        .profile-img {
+            width: 140px; height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #fff;
+            position: relative;
+            z-index: 5;
+        }
+
+        h2 { font-size: 32px; font-weight: 900; color: #fff; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 2px; }
+
+        /* আপনার স্বাগতম মেসেজ */
+        .welcome-text {
+            font-size: 15px;
+            color: #ccc;
+            margin-bottom: 35px;
+            line-height: 1.6;
+        }
+
+        .links-wrapper { display: flex; flex-direction: column; gap: 18px; }
+
+        /* প্রিমিয়াম বাটন */
+        .btn {
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 18px 25px;
+            text-decoration: none; color: white;
+            font-weight: 700; border-radius: 22px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: 0.4s;
+            position: relative;
+            overflow: hidden;
+            text-transform: uppercase;
+        }
+
+        .btn:hover {
+            background: white; color: black;
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 20px 40px rgba(11, 232, 129, 0.3);
+        }
+
+        .btn i { font-size: 22px; }
+
+        /* মাইলস্টোন ট্র্যাকার */
+        .milestone { margin-top: 30px; text-align: left; background: rgba(0,0,0,0.3); padding: 18px; border-radius: 25px; }
+        .milestone-info { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 10px; color: #aaa; }
+        .progress-bar { width: 100%; height: 8px; background: rgba(255,255,255,0.1); border-radius: 10px; overflow: hidden; }
+        .progress-fill { width: 75%; height: 100%; background: linear-gradient(to right, var(--neon-green), #00f2fe); animation: barFill 3s ease; }
+
+        @keyframes barFill { from { width: 0; } }
+
+        footer { margin-top: 40px; font-size: 11px; opacity: 0.3; letter-spacing: 5px; font-weight: 900; }
+
+    </style>
+</head>
+<body>
+
+    <div class="cursor-dot" id="cursor"></div>
+    <div id="lights-bg"></div>
+
+    <div class="master-card" id="card">
+        <!-- লোগো সেকশন - আপনার পছন্দের সবুজ লাইটিং ঠিক করা হয়েছে -->
+        <div class="profile-ring">
+            <img src="https://i.ibb.co.com/0pgbZwfb/20260218-213930.jpg" alt="Khaddo Kotha" class="profile-img">
+        </div>
+
+        <h2>Khaddo Kotha</h2>
+
+        <!-- আপনার স্বাগতম মেসেজটি পুনরায় যোগ করা হয়েছে -->
+        <p class="welcome-text">
+            স্বাগতম! নিচে আমাদের সকল সোশ্যাল মিডিয়া লিংক দেওয়া আছে। <br> সাথে থাকতে নিচের বাটনে ক্লিক করুন।
+        </p>
+
+        <div class="links-wrapper">
+            <a href="https://www.facebook.com/profile.php?id=61588585431259" target="_blank" class="btn">
+                <i class="fab fa-facebook-f"></i> <span>Facebook Profile</span> <i class="fas fa-chevron-right"></i>
+            </a>
+            <a href="https://www.tiktok.com/@khaddo.kotha?_r=1&_t=ZS-941li58CmU3" target="_blank" class="btn">
+                <i class="fab fa-tiktok"></i> <span>TikTok Channel</span> <i class="fas fa-chevron-right"></i>
+            </a>
+            <a href="https://youtube.com/@khaddokothaofficial?si=oripmB9EYWKpmpsu" target="_blank" class="btn">
+                <i class="fab fa-youtube"></i> <span>YouTube Studio</span> <i class="fas fa-chevron-right"></i>
+            </a>
+            <a href="mailto:mdhello4343@gmail.com" class="btn" style="border: 1px solid var(--neon-green);">
+                <i class="fas fa-envelope"></i> <span>Business Email</span> <i class="fas fa-paper-plane"></i>
+            </a>
+        </div>
+
+        <!-- মাইলস্টোন -->
+        <div class="milestone">
+            <div class="milestone-info">
+                <span>Goal: 100K Followers</span>
+                <span>75% Achieved</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+
+        <footer>AI MOTION HUB • 2026</footer>
+    </div>
+
+    <script>
+        // ১. ৫২টি আনলিমিটেড কালার চেঞ্জিং মরিচ বাত্তি
+        const bg = document.getElementById('lights-bg');
+        for (let i = 0; i < 52; i++) {
+            const light = document.createElement('div');
+            light.className = 'light';
+            light.style.top = Math.random() * 100 + '%';
+            light.style.left = Math.random() * 100 + '%';
+            light.style.animationDelay = Math.random() * 5 + 's';
+            bg.appendChild(light);
+        }
+
+        // ২. মাউস ট্রেইল মুভমেন্ট
+        const cursor = document.getElementById('cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+
+        // ৩. ৩ডি কার্ড টিল্ট (মাউস নাড়ালে কার্ড কাত হবে)
+        const card = document.getElementById('card');
+        document.addEventListener('mousemove', (e) => {
+            let xAxis = (window.innerWidth / 2 - e.pageX) / 25;
+            let yAxis = (window.innerHeight / 2 - e.pageY) / 25;
+            card.style.transform = `rotateY(${xAxis}deg) rotateX(${yAxis}deg)`;
+        });
+        document.addEventListener('mouseleave', () => card.style.transform = `rotate(0)`);
+    </script>
+</body>
+</html>
